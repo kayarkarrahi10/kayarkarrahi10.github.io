@@ -2,7 +2,7 @@
 
 Portfolio website of **Rahi Kayarkar**, a training, facilitation and program professional based in Bengaluru. It's styled as a vintage newspaper front page.
 
-**Live site:** https://rahikayarkar.bhargavparmar.dev
+**Live site:** https://kayarkarrahi10.github.io
 
 ## What's in this repository
 
