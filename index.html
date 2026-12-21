@@ -84,6 +84,16 @@
 
   .onair { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
   .onair h3 { font-size:16px; margin-top:6px; }
+  .inprint { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:26px 0 18px; }
+  .clipping { display:block; position:relative; text-decoration:none; background:#fbf8f1; border:3px double var(--rule);
+    padding:18px 22px 16px; box-shadow:2px 3px 8px rgba(0,0,0,.14); transform:rotate(-.6deg); transition:transform .2s, box-shadow .2s; }
+  .clipping:nth-child(2) { transform:rotate(.5deg); }
+  .clipping:hover { transform:rotate(0) translateY(-2px); box-shadow:3px 6px 14px rgba(0,0,0,.2); }
+  .clipping .kicker { text-align:center; border-bottom:1px solid var(--rule); padding-bottom:6px; margin-bottom:10px; }
+  .clipping h3 { font-size:22px; font-weight:900; text-align:center; }
+  .clipping .meta { text-align:center; margin:8px 0 6px; }
+  .clipping .read { display:block; text-align:right; font-size:11px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; color:var(--accent); }
+  .clipping:hover .read { text-decoration:underline; }
 
   .back { display:grid; grid-template-columns:1.3fr 1fr 1fr; }
   .back > div { padding:0 20px; border-right:1px solid var(--rule); }
@@ -104,6 +114,7 @@
     .front, .grid3, .back { grid-template-columns:1fr; }
     .front > *, .grid3 > article, .back > div { padding:0 !important; border-right:0 !important; border-bottom:1px solid var(--rule); margin-bottom:16px; }
     .onair { grid-template-columns:1fr 1fr; }
+    .inprint { grid-template-columns:1fr; }
     .cols2 { column-count:1; }
     nav { flex-wrap:wrap; gap:14px; }
     .dateline span:nth-child(2) { display:none; }
@@ -136,8 +147,8 @@
       <div class="deck">Leading a video team by day, Rahi Kayarkar also designed and teaches the institute’s communication skills program: 75+ sessions and counting.</div>
       <div class="byline">By the Editorial Desk · Bengaluru, Dec 2026</div>
       <figure style="margin:0">
-        <div class="photo">Photo: Rahi in a communication class</div>
-        <figcaption>Role plays, mock interviews and quizzes are the backbone of the daily communication sessions. (Photo to be added)</figcaption>
+        <img class="photo" src="images/rahi-nh-classroom.jpg" alt="Rahi Kayarkar presenting to a class of learners at Networkers Home" style="object-position:50% 70%">
+        <figcaption>In session: Rahi Kayarkar leads a communication skills class at Networkers Home, Bengaluru.</figcaption>
       </figure>
       <div class="cols2">
         <p class="drop">Since joining Networkers Home in July 2026, Rahi Kayarkar has run two jobs in one. As Media Manager she leads a team of editors, designers, a social media manager and interns, plans the weekly content calendar, and is the final word on every video and thumbnail.</p>
@@ -158,7 +169,7 @@
       </div>
       <div class="quote">“Every program should work for the people it is designed for.”</div>
       <figure style="margin:0">
-        <div class="photo tall">Portrait of Rahi</div>
+        <img class="photo tall" src="images/rahi-portrait.jpg" alt="Portrait of Rahi Kayarkar" style="object-position:50% 80%">
         <figcaption>Rahi Kayarkar, M.A. Education, Azim Premji University.</figcaption>
       </figure>
     </aside>
@@ -171,6 +182,10 @@
         <div class="kicker">Education · 2024–2026</div>
         <h2>Hyderabad Students Run Their Own School Bank</h2>
         <div class="meta">Svatah Education Foundation · Program Facilitator</div>
+        <figure style="margin:0 0 4px">
+          <img class="photo" src="images/rahi-teaching-landscape.avif" alt="Rahi Kayarkar at the whiteboard as a classroom of school students raise their hands" style="object-position:50% 45%">
+          <figcaption>Hands up: a classroom session with school students.</figcaption>
+        </figure>
         <p><span class="place">HYDERABAD —</span> In four schools, 600+ students in Grades 6–9 learned budgeting, saving, insurance and FD/RD/PPF/SIP not from slides, but by running a bank: collections, deposit slips and passbook entries, all handled by students.</p>
         <p>The program reached beyond classrooms, too: 700+ adult learners at L&amp;T, Porter and Zomato took the same financial literacy training, extending it to corporate and gig-economy workers.</p>
       </article>
@@ -192,12 +207,28 @@
   </section>
 
   <section id="onair">
-    <div class="section-title">On Air</div>
+    <div class="section-title">On Air &amp; In Print</div>
     <div class="onair">
-      <div><div class="photo">Video</div><h3>Podcast with interns</h3><div class="meta">25 episodes · Networkers Home</div></div>
-      <div><div class="photo">Video</div><h3>A day in the life</h3><div class="meta">Networkers Home · YouTube</div></div>
-      <div><div class="photo">Video</div><h3>“Why Are We Only Studying the Victim?”</h3><div class="meta">NoSmalltalk-X · Planet Alba Biz</div></div>
-      <div><div class="photo">Video</div><h3>“What is Consent Within a Marriage?”</h3><div class="meta">NoSmalltalk-X · Planet Alba Biz</div></div>
+      <div><iframe class="photo" src="https://www.youtube-nocookie.com/embed/videoseries?list=PLLdXhm_MQoo0" title="Podcast with AI interns (playlist)" loading="lazy" allowfullscreen allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>Podcast with interns</h3><div class="meta">25 episodes · Networkers Home</div></div>
+      <div><iframe class="photo" src="https://www.youtube-nocookie.com/embed/gNweeKsLLRU" title="A day in the life of a cybersecurity student at Networkers Home" loading="lazy" allowfullscreen allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>A day in the life</h3><div class="meta">Networkers Home · YouTube</div></div>
+      <div><iframe class="photo" src="https://www.youtube-nocookie.com/embed/Oxk1HAiY7po" title="Will AI and networking go hand in hand? AI intern testimonials" loading="lazy" allowfullscreen allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>AI interns speak</h3><div class="meta">Testimonials · 5.1k views</div></div>
+      <div><iframe class="photo" src="https://www.youtube-nocookie.com/embed/m_O2cA08mFc" title="Students from across India and around the world are learning here" loading="lazy" allowfullscreen allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>Learning from everywhere</h3><div class="meta">Promotional Short · Networkers Home</div></div>
+      <div><iframe class="photo" src="https://www.youtube-nocookie.com/embed/videoseries?list=PLDZf6gBs-3p4X8loewO1y4HGUsApGBqgp" title="Voices of Victory (playlist)" loading="lazy" allowfullscreen allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>Voices of Victory</h3><div class="meta">Student testimonials · Playlist</div></div>
+      <div><iframe class="photo" src="https://www.youtube-nocookie.com/embed/videoseries?list=PLDZf6gBs-3p5_RWRTmseAlJxCaDLwxn4P" title="HR mock interviews (playlist)" loading="lazy" allowfullscreen allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe><h3>HR mock interviews</h3><div class="meta">Network engineer roles · Playlist</div></div>
+    </div>
+    <div class="inprint">
+      <a class="clipping" href="https://www.planetalba.biz/nos-x-season1" target="_blank" rel="noopener">
+        <div class="kicker">As featured in · Planet Alba</div>
+        <h3>“Why Are We Only Studying the Victim?”</h3>
+        <div class="meta">NoSmalltalk-X · Interview by Albert Schiller</div>
+        <span class="read">Read the piece →</span>
+      </a>
+      <a class="clipping" href="https://www.planetalba.biz/post/what-is-consent-within-a-marriage" target="_blank" rel="noopener">
+        <div class="kicker">As featured in · Planet Alba</div>
+        <h3>“What is Consent Within a Marriage?”</h3>
+        <div class="meta">NoSmalltalk-X · Interview by Albert Schiller</div>
+        <span class="read">Read the piece →</span>
+      </a>
     </div>
   </section>
 
@@ -224,7 +255,7 @@
         <p style="text-align:center;margin:8px 0 2px;font-size:13px">rahi.kayarkar10@gmail.com</p>
         <a class="btn" href="mailto:rahi.kayarkar10@gmail.com">Email</a>
         <a class="btn" href="https://www.linkedin.com/in/rahi-kayarkar">LinkedIn</a><br>
-        <a class="btn" href="resume/Rahi_Kayarkar_CV.pdf" target="_blank" rel="noopener">Download Resume</a>
+        <a class="btn" href="resume/Rahi_Kayarkar_CV_2026.pdf" download="Rahi_Kayarkar_CV_2026.pdf" type="application/pdf">Download Resume</a>
       </div>
     </div>
   </section>

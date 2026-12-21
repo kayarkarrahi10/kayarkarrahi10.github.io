@@ -2,7 +2,7 @@
 
 Portfolio website of **Rahi Kayarkar**, a training, facilitation and program professional based in Bengaluru. It's styled as a vintage newspaper front page.
 
-**Live site:** https://kayarkarrahi10.github.io
+**Live site:** https://rahikayarkar.bhargavparmar.dev
 
 ## What's in this repository
 
@@ -14,7 +14,7 @@ Portfolio website of **Rahi Kayarkar**, a training, facilitation and program pro
 ├── .nojekyll         Tells GitHub Pages to serve files as they are
 ├── images/           Photos for the site (see images/README.md)
 └── resume/
-    └── Rahi_Kayarkar_CV.pdf   CV for the "Download Resume" button (no phone number)
+    └── Rahi_Kayarkar_CV_2026.pdf   CV for the "Download Resume" button (no phone number)
 ```
 
 ## Page sections
@@ -53,7 +53,7 @@ Every push to `main` goes live in about a minute.
 |---|---|
 | Text of any story | `index.html`. Each section is marked with an `id`: `front`, `features`, `onair`, `notices`, `classifieds` |
 | Photos | Add files to `images/` and swap the placeholders (see `images/README.md`) |
-| Resume | Replace `resume/Rahi_Kayarkar_CV.pdf`, keeping the same file name |
+| Resume | Replace `resume/Rahi_Kayarkar_CV_2026.pdf`, keeping the same file name (or update the link in the Classifieds section of `index.html`) |
 | Colours | The `:root` variables at the top of the `<style>` block in `index.html` |
 
 ### Adding a YouTube video to "On Air"
@@ -66,7 +66,8 @@ Replace one of the `<div class="photo">Video</div>` boxes with:
   allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe>
 ```
 
-`VIDEO_ID` is the part after `v=` in the YouTube link.
+`VIDEO_ID` is the part after `v=`, `youtu.be/` or `shorts/` in the YouTube link (drop anything after `?`).
+For a playlist, use `https://www.youtube-nocookie.com/embed/videoseries?list=PLAYLIST_ID` as the `src`.
 
 ## Privacy
 
