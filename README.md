@@ -10,7 +10,6 @@ Portfolio website of **Rahi Kayarkar**, a training, facilitation and program pro
 .
 ├── index.html        The whole site: one page, HTML and CSS, no build step
 ├── 404.html          "Page not found" page, in the same newspaper style
-├── CNAME             Custom domain used by GitHub Pages
 ├── .nojekyll         Tells GitHub Pages to serve files as they are
 ├── images/           Photos for the site (see images/README.md)
 └── resume/
@@ -24,14 +23,14 @@ Portfolio website of **Rahi Kayarkar**, a training, facilitation and program pro
 | Masthead | Site title, edition line, today's date (set automatically) |
 | Front Page | Lead story on the current role, "By the Numbers" box, pull quote, portrait |
 | Features | One article per past role: Svatah, The Atelier, Vishakha |
-| On Air | Podcasts, videos and media interviews |
+| On Air & In Print | YouTube videos and playlists, plus press clippings for the Planet Alba interviews |
 | Op-Ed | Short piece on teaching philosophy |
 | Notices | Education and certifications |
 | Classifieds | "Available for hire" box with email, LinkedIn and resume download |
 
 ## Running it locally
 
-No tools are needed. Open `index.html` in a browser. To test the 404 page and relative links the way GitHub serves them:
+No tools are needed, but serve the folder rather than double-clicking `index.html`: YouTube embeds refuse to play from a `file://` page (Error 153). This also tests the 404 page and relative links the way GitHub serves them:
 
 ```bash
 python3 -m http.server 8000
@@ -40,10 +39,11 @@ python3 -m http.server 8000
 
 ## Deploying (GitHub Pages)
 
+The repository is `kayarkarrahi10/kayarkarrahi10.github.io`, so GitHub Pages publishes it at **https://kayarkarrahi10.github.io** with no custom domain or DNS setup.
+
 1. Push to the `main` branch.
 2. **Settings → Pages → Build and deployment:** Source **Deploy from a branch**, Branch **main**, folder **/ (root)**.
-3. **Custom domain:** `rahikayarkar.bhargavparmar.dev`. This is already set by the `CNAME` file. The DNS needs a CNAME record `rahikayarkar` → `<github-username>.github.io`.
-4. Tick **Enforce HTTPS**. `.dev` domains only work over HTTPS.
+3. Leave **Custom domain** empty and tick **Enforce HTTPS**. Do not add a `CNAME` file; it would redirect the site to whatever domain it names.
 
 Every push to `main` goes live in about a minute.
 
